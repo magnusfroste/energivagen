@@ -334,6 +334,7 @@
     hudstjarnor.textContent = S.stjarnor + " ★";
     fragrad.textContent = u.fraga;
     forklaring.hidden = true; forklaring.textContent = "";
+    $("nastarad").hidden = true;
     svar.innerHTML = "";
     rita(u);
     blanda(u.alt.length).forEach(function (i) {
@@ -360,7 +361,7 @@
       markera(i, "ratt");
       forklaring.textContent = u.forklaring; forklaring.hidden = false;
       prata(D.RATT + " " + u.forklaring);
-      S.timer = setTimeout(function () { S.timer = null; nasta(); }, 4800);
+      $("nastarad").hidden = false;
     } else {
       S.fel++;
       markera(i, "fel");
@@ -371,6 +372,7 @@
 
   function nasta() {
     if (!S.svarad) return;
+    $("nastarad").hidden = true;
     S.svarad = false;
     if (S.timer) { clearTimeout(S.timer); S.timer = null; }
     tyst();
@@ -415,6 +417,7 @@
     prata(D.NIVAER[0].intro);
   }
 
+  $("nasta").addEventListener("click", nasta);
   document.querySelector("#startskarm .play").addEventListener("click", starta);
   $("spela-igen").addEventListener("click", function () { $("slutskarm").hidden = true; starta(); });
 
