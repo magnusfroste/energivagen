@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Näringsväven – vem äter vem?</title>
+<meta name="description" content="Näringskedjor, fotosyntes, cellandning och kretslopp: vem äter vem, var tar energin vägen och hur får växter och djur sin mat? Biologi åk 4–6.">
+<meta name="theme-color" content="#2f6b4f">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-09">
+<link rel="canonical" href="https://naringsvaven.shipholm.dev/">
+<meta property="og:title" content="Näringsväven – vem äter vem?">
+<meta property="og:description" content="Femton uppgifter om näringskedjor, fotosyntes, cellandning, nedbrytare och kretslopp. Biologi åk 4–6.">
+<meta property="og:image" content="https://naringsvaven.shipholm.dev/og.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="skolappar:kotten" content="top-left">
+<style>
+:root{--papper:#f7f2e6;--text:#22303a;--mork:#1b2833;--kort:#fffdf6;--ljus:#cfdbe2;--accent:#2f6b4f;--fel:#b5493f;}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="hud">
+  <div class="hud-rad">
+    <span class="hud-niva" id="hudniva">Nivå 1</span>
+    <span class="hud-upg" id="hudupg">1/5</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+    <span class="hud-stjarnor" id="hudstjarnor">0 ★</span>
+  </div>
+</div>
+
+<main id="spela" hidden>
+  <p class="fragrad" id="fragrad"></p>
+  <div class="scen" id="scen"></div>
+  <div class="svar" id="svar"></div>
+  <p class="forklaring" id="forklaring" hidden></p>
+</main>
+
+<section class="skarm" id="startskarm">
+  <div class="start-lada">
+    <h1>Näringsväven</h1>
+    <p class="underrubrik">Vem äter vem? Var kommer energin ifrån? Följ maten från solen till gräset, haren och räven – och tillbaka till jorden igen.</p>
+    <button class="play">Spela</button>
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p><strong>Vad appen tränar:</strong> eleven möter näringskedjan som begrepp – producenter, konsumenter och nedbrytare – och hur energi rör sig genom den. Nivå två tar fotosyntesen och cellandningen: koldioxid, vatten och ljus blir socker och syre, och cellandningen bryter ner sockret igen med syre. Nivå tre handlar om nedbrytare, kolets kretslopp och om anpassningar: kaktusens vattenbesparing, fjärilens kamouflage och varför biologisk mångfald gör ekosystemet stadigare. Varje svar följs av en förklaring.</p>
+      <p class="lgr22">Lgr22, Biologi åk 4–6: ”Näringskedjor och kretslopp i närmiljön. Djurs, växters och svampars samspel med varandra och hur några miljöfaktorer påverkar dem. Fotosyntes och cellandning.” (BI.4-6.1.2) ”Biologisk mångfald och organismers anpassningar till miljön.” (BI.4-6.1.1)</p>
+      <p><strong>Källor:</strong> Skolverkets kursplan i biologi (Lgr22); Naturhistoriska riksmuseet och Naturvårdsverket – skolmaterial om näringskedjor, fotosyntes och biologisk mångfald.</p>
+      <p><strong>Så spelar du:</strong> tryck på Spela och välj det kort som passar bilden. Fel svar kostar inget – du får en ledtråd och provar igen. Fem uppgifter per nivå, tre nivåer, femton stjärnor.</p>
+      <p class="version">Version 1 · uppdaterad 2026-12-09 · Näringsväven · <a href="https://www.skolappar.org/app/naringsvaven">Näringsväven på skolappar.org</a> · gratis, utan konto och utan reklam</p>
+    </details>
+  </div>
+</section>
+
+<section class="skarm" id="nivaklar" hidden>
+  <div class="start-lada">
+    <h2 id="niva-titel">Nivån är klar!</h2>
+    <p class="slutstjarnor" id="niva-stjarnor"></p>
+    <button class="play" id="niva-vidare">Nästa nivå</button>
+  </div>
+</section>
+
+<section class="skarm" id="slutskarm" hidden>
+  <div class="start-lada">
+    <h2>Alla nivåer är klara!</h2>
+    <p class="slutstjarnor" id="slut-stjarnor"></p>
+    <p>Du kan näringskedjor och kretslopp – solen ger energi, växterna bygger mat och nedbrytarna lämnar tillbaka.</p>
+    <button class="play" id="spela-igen">Spela igen</button>
+  </div>
+</section>
+
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
