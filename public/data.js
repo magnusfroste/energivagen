@@ -24,7 +24,7 @@
     { niva: 1, ritning: "pil",
       fraga: "I en sjö finns plankton, mört och gädda. Vilken ordning är rätt?",
       alt: ["Gädda, mört, plankton", "Plankton, mört, gädda", "Mört, plankton, gädda"], r: 1,
-      forklaring: "Näringskedjan börjar med plankton som gör sin egen mat med ljuset. Mörten äter plankton och gäddan äter mört. Pilarna visar vart energin tar vägen." },
+      forklaring: "Näringskedjan börjar med plankton. De små växtplanktonen gör sin egen mat med ljuset. Mörten äter plankton och gäddan äter mört. Pilarna visar vart energin tar vägen." },
     { niva: 1, ritning: "topp",
       fraga: "Vad händer om rävarna i skogen försvinner?",
       alt: ["Hararna blir fler och gräset minskar", "Ingenting alls händer", "Gräset blir större och starkare"], r: 0,

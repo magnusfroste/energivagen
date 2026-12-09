@@ -9,7 +9,7 @@ window.__ROST = {
  "Vad händer med energin när räven äter haren?": "7299d1cca2",
  "Rätt! Vid varje steg i näringskedjan försvinner mycket energi som värme. Därför krävs det många harar för att föda få rävar, och en kedja har sällan fler än fyra eller fem steg.": "529ff0832e",
  "I en sjö finns plankton, mört och gädda. Vilken ordning är rätt?": "fede14a8a0",
- "Rätt! Näringskedjan börjar med plankton som gör sin egen mat med ljuset. Mörten äter plankton och gäddan äter mört. Pilarna visar vart energin tar vägen.": "e44dfc3be4",
+ "Rätt! Näringskedjan börjar med plankton. De små växtplanktonen gör sin egen mat med ljuset. Mörten äter plankton och gäddan äter mört. Pilarna visar vart energin tar vägen.": "89dbc6ea5a",
  "Vad händer om rävarna i skogen försvinner?": "79e94aa182",
  "Rätt! Räven är en toppkonsument som håller nere antalet harar. Utan rävar blir hararna fler, och då äter de mer gräs. Alla led i en näringskedja påverkar varandra.": "8b80a5d672",
  "Vad behöver växten för att göra socker i fotosyntesen?": "40512f0ef2",
