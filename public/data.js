@@ -1,4 +1,4 @@
-/* Näringsväven – näringskedjor, fotosyntes, cellandning och kretslopp.
+/* Energivägen – näringskedjor, fotosyntes, cellandning och kretslopp.
    Biologi åk 4–6 (Lgr22 BI.4-6.1.2, BI.4-6.1.1). 15 uppgifter i tre nivåer.
    All text som appen säger står här, så mp3.py kan spela in exakt samma meningar. */
 (function () {

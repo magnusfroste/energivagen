@@ -1,4 +1,4 @@
-/* Näringsväven – spel. Näringskedjor, fotosyntes, cellandning och kretslopp, biologi åk 4–6. */
+/* Energivägen – spel. Näringskedjor, fotosyntes, cellandning och kretslopp, biologi åk 4–6. */
 (function () {
   "use strict";
   var D = window.NV;
